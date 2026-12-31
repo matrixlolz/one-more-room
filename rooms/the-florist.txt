@@ -1,0 +1,26 @@
+title: The Florist
+by: matrixlolz
+paint: rose
+story: She waters every step she takes, and then she cannot get home.
+
+map:
+########
+#..f#..#
+#.#f...#
+#..###f#
+#@.>...#
+#f...f.#
+########
+
+things:
+f = tulip
+v = vine
+
+rules:
+You can carry tulips.
+After every step, a vine appears behind you.
+Vines block the way.
+The exit stays shut until there are no tulips left.
+
+hint: You cannot cross your own path. Draw the whole line in your head before the first step.
+solution: DRUULUURRDRRRDDDLULL

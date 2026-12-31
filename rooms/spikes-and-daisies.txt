@@ -1,0 +1,24 @@
+title: Spikes and Daisies
+by: matrixlolz
+paint: mustard
+story: The conservatory cannot decide what it wants to grow up to be.
+
+map:
+##########
+#>ss#.f..#
+#.s#s#..##
+#.s#..s.##
+#f.f.s#s@#
+#...#f#f.#
+##########
+
+things:
+s = spike
+f = daisy / daisies
+
+rules:
+Spikes are deadly.
+Every 3 steps, spikes and daisies trade places.
+
+hint: Say it out loud: one, two, change. A daisy is safe only if you know what number you are on.
+solution: DUDULUUUDDLLLDUUDDLDLUULUU

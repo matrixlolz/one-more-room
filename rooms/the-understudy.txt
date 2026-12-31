@@ -1,0 +1,26 @@
+title: The Understudy
+by: matrixlolz
+paint: plum
+story: He has learned your part by heart. He would like to try the furniture next.
+
+map:
+########
+#.....>#
+#@#.#..#
+##.##.s#
+#.c...##
+#.p.#..#
+########
+
+things:
+s = shadow
+c = chair
+p = rug
+
+rules:
+The shadow copies your steps.
+Chairs can be pushed.
+The exit is only open while a chair is on a rug.
+
+hint: Your shadow pushes chairs as well as you do. Is it really you who has to move this one?
+solution: URRRRDLDLLDLLURULRDRUUUR

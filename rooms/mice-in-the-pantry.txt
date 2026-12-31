@@ -1,0 +1,27 @@
+title: Mice in the Pantry
+by: matrixlolz
+paint: moss
+story: Three mice, two traps and one of you. The mice have done the sums.
+
+map:
+###### ###
+#....###b#
+#@#...#..#
+#...>##.m#
+##.#..##.#
+#m.......#
+#.b#.....#
+##########
+
+things:
+m = mouse / mice
+b = mousetrap
+
+rules:
+Mice chase you.
+Mice are deadly.
+When a mouse lands on a mousetrap, both disappear.
+The exit stays shut until there are no mice left.
+
+hint: A mouse always takes the longer way first. Stand so that the longer way leads over a trap.
+solution: URUULURRDDLDDDDURRRRRRLULLLLLUULUURRDDLDDRRRRRRUUUUUDDDDLLLULU

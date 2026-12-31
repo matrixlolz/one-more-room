@@ -1,0 +1,29 @@
+title: A Quiet Game of Skittles
+by: matrixlolz
+paint: brick
+story: The gong wakes the porter, and the porter has the key.
+
+map:
+#########
+#......v#
+#.#..#..#
+#..#..bb#
+#>..@...#
+#v.g..#.#
+#########
+
+things:
+b = barrel
+v = vase
+g = gong
+
+rules:
+Barrels slide until something stops them.
+Vases block the way.
+Gongs block the way.
+When a barrel hits a vase, you lose.
+When a barrel hits a gong, the exit opens.
+The exit is shut.
+
+hint: Which square must a barrel leave from to hit the gong? Now, how do you stop one there?
+solution: UUURRDRDLUULLDDDRDLULLLL

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>One More Room</title>
+<meta name="description" content="A puzzle house that strangers keep building. Every room has its own rules, written in plain English. Play them all, then add yours.">
+<meta property="og:title" content="One More Room">
+<meta property="og:description" content="A puzzle house that strangers keep building. Every room has its own rules.">
+<meta property="og:image" content="https://matrixlolz.github.io/one-more-room/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="src/style.css">
+<script type="module" src="src/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the room</a>
+<header class="bar">
+  <a class="home" href="#/">One More Room</a>
+  <nav>
+    <a href="#/workshop">Build a room</a>
+    <a href="#/easel">Draw a picture</a>
+    <a id="code-link" href="https://github.com/matrixlolz/one-more-room">Code</a>
+    <button id="sound" type="button" aria-pressed="true">Sound on</button>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="wait">Lighting the lamps…</p></main>
+<p id="said" class="unseen" role="status" aria-live="polite"></p>
+<noscript><p class="wait">The house needs JavaScript to open its doors.</p></noscript>
+</body>
+</html>

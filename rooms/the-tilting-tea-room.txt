@@ -1,0 +1,28 @@
+title: The Tilting Tea Room
+by: matrixlolz
+paint: mint
+story: Tea is served at four. By five past, it is served somewhere else.
+
+map:
+  ########
+###....#.#
+#........#
+#.#.cc...#
+#p...#...#
+#r>@.#l..#
+##########
+
+things:
+c = teapot
+r = red lever
+l = blue lever
+p = tray
+
+rules:
+Teapots block the way.
+When you step on a red lever, every teapot slides left.
+When you step on a blue lever, every teapot slides down.
+The exit is only open while a teapot is on a tray.
+
+hint: You are the only thing in here that a teapot will stop for.
+solution: UUURRRDDDUUULLDDLLLDURRRURRDDUUULLLLLDDDR

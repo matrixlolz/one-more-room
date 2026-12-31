@@ -1,0 +1,17 @@
+{
+  "name": "one-more-room",
+  "version": "1.0.0",
+  "description": "A puzzle house that strangers keep building. Every room has its own rules, written in plain English.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node tools/serve.js",
+    "check": "node tools/check.js",
+    "test": "node --test",
+    "build": "node tools/build.js",
+    "sentences": "node tools/sentences.js",
+    "picture": "node tools/picture.js"
+  }
+}

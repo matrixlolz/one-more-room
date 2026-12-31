@@ -1,0 +1,25 @@
+title: Mind the Floor
+by: matrixlolz
+paint: rust
+story: The kitchen floor will hold each guest exactly once.
+
+map:
+#######
+#>.ccc#
+##@ccc##
+ ###ccc#
+ #ccc#c#
+ #ccccc#
+ #######
+
+things:
+c = cracked tile
+h = hole
+
+rules:
+When you step off a cracked tile, it turns into a hole.
+You cannot walk on holes.
+The exit stays shut until there are no cracked tiles left.
+
+hint: Every tile, once. Dead ends have to be last, and only one place can be last.
+solution: RRDDLLDRRRRUULUULLLL

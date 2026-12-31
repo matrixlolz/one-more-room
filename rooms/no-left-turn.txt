@@ -1,0 +1,27 @@
+title: No Left Turn
+by: matrixlolz
+paint: mustard
+story: The butler drives on the right, walks on the right and is always right.
+
+map:
+###########
+#..h.#.#h.#
+###.c.....#
+#.........#
+#...#.#@m.#
+#...####>m#
+#####  ####
+
+things:
+c = coat rack
+h = hatch
+m = door mat
+
+rules:
+You cannot walk left.
+Coat racks can be pushed.
+When you step on a hatch, you jump to the other hatch.
+When you step on a door mat, you go back to the start.
+
+hint: There is one way to the left in this room, and it is not on foot.
+solution: UURURDRRRRUDDRRRURDRDD

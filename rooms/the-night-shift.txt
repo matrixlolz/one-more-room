@@ -1,0 +1,30 @@
+title: The Night Shift
+by: matrixlolz
+paint: slate
+story: Two guards, one lamp. They have agreed not to talk about the lamp.
+
+map:
+###########
+#n.....g@.#
+#....##u..#
+#.>.##...n#
+#.#.#.....#
+###..#k.#.#
+  #########
+
+things:
+n = guard
+u = watchman / watchmen
+k = key
+g = gate
+
+rules:
+Guards walk right and back.
+Watchmen walk down and back.
+Guards are deadly.
+You can carry keys.
+Keys open gates.
+You can only see 3 steps away.
+
+hint: Walking into a wall still lets time pass. Waiting is a move.
+solution: UUUUDDDLDULUURULULLLDLDL

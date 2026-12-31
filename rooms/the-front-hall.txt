@@ -1,0 +1,21 @@
+title: The Front Hall
+by: matrixlolz
+paint: plum
+story: The house has only just met you, and already the chairs are in the way.
+
+map:
+########
+#..@##.#
+#..#...#
+#.#..c.#
+#.c..c>#
+########
+
+things:
+c = chair
+
+rules:
+Chairs can be pushed.
+
+hint: You can only push, never pull. Look where a chair will end up before you lean on it.
+solution: LDLDDRRURURRDD

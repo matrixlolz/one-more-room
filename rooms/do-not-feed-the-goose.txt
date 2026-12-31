@@ -1,0 +1,26 @@
+title: Do Not Feed the Goose
+by: matrixlolz
+paint: moss
+story: The goose was here before the house. It would like you to know that.
+
+map:
+#########
+#.#...#.#
+#..p....#
+#.#..@..#
+#.#>##.g#
+#.......#
+#.#....##
+########
+
+things:
+g = goose / geese
+p = plate
+
+rules:
+Geese chase you.
+Geese are deadly.
+The exit is only open while a goose is on a plate.
+
+hint: The goose is not clever. It walks into the same wall for as long as you stand behind it.
+solution: ULLLLDDDRRRRRLULLLLUUURRDD

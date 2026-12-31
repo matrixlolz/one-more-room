@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Build a room in the workshop
+    url: https://matrixlolz.github.io/one-more-room/#/workshop
+    about: You don't need an issue for a room. Write it, play it and send it.

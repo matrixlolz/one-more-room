@@ -1,0 +1,25 @@
+title: The Flooded Cellar
+by: matrixlolz
+paint: navy
+story: The wine is safe. The wine is, in fact, everywhere.
+
+map:
+#########
+#w....ww##
+#.#..wc.w#
+#>w.#.#@w#
+#.#...c.##
+#.##..wcw#
+##########
+
+things:
+c = crate
+w = water
+
+rules:
+Crates can be pushed.
+You cannot walk on water.
+When a crate lands on water, both disappear.
+
+hint: Three crates. Decide which water you really need to cross before you spend one.
+solution: DLRUULLLLDDRDRUUDRRUULLLRDDLLUURULLLDD

@@ -1,0 +1,27 @@
+title: Two Mirrors
+by: matrixlolz
+paint: slate
+story: Aunt Odile bought a mirror. A week later there were two, and no aunt.
+
+map:
+ ########
+ #.m..#.##
+####..#..#
+#..c.....#
+#...m...##
+#.p..#>@.#
+##########
+
+things:
+c = trunk
+m = mirror
+p = carpet
+
+rules:
+Trunks can be pushed.
+When you step on a mirror, you jump to the other mirror.
+When a trunk lands on a mirror, it jumps to the other mirror.
+The exit is only open while a trunk is on a carpet.
+
+hint: The trunk can go through a mirror too, and it comes out where you could never have pushed it.
+solution: ULLLLRLLURDRLRUURULDDRDLLRLULDURRRDRD

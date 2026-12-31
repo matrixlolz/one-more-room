@@ -1,0 +1,22 @@
+name: Something is broken
+description: A room, the workshop or a page does not work as it should
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      placeholder: The room "Wet Feet", or the workshop
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Your browser
+      placeholder: Firefox on Android

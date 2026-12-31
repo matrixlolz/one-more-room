@@ -1,0 +1,24 @@
+title: Your Other Half
+by: matrixlolz
+paint: rose
+story: There is a mirror in this room, but nobody can find the glass.
+
+map:
+#########
+#.@#....#
+#......##
+#.......#
+#...r..##
+###t.#.>#
+  #######
+
+things:
+t = twin
+r = rug
+
+rules:
+The twin mirrors your steps.
+The exit is only open while the twin is on the rug.
+
+hint: A wall stops one of you and not the other. That is how you change the distance between you.
+solution: DDDLDRRRRRURUUULLLDRRDLR

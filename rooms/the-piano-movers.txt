@@ -1,0 +1,26 @@
+title: The Piano Movers
+by: matrixlolz
+paint: navy
+story: Each time a piano moves, the whole wall clears its throat and thinks again.
+
+map:
+#########
+#.#.....#
+#..#o...#
+#o.#g..c#
+#>.##.@.#
+#..gc.#o#
+#########
+
+things:
+c = piano
+g = gate
+o = gap
+
+rules:
+Pianos can be pushed.
+Gates block the way.
+When you push a piano, gates and gaps trade places.
+
+hint: Count your pushes. An odd number and an even number leave you in two different rooms.
+solution: RUDLLDLRUUUURRDLDDLDLLRURRUDLLDLLLUL

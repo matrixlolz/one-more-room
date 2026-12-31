@@ -1,0 +1,24 @@
+title: Wet Feet
+by: matrixlolz
+paint: teal
+story: Somebody left a window open all winter. The ballroom has not forgiven them.
+
+map:
+###########
+#@iii#iii.#
+#ii##.i.ii#
+##ii.ii#i##
+#i.iiiiiii#
+###ii>i.#i#
+#iiiiiiiii#
+#i.ii#iii##
+##########
+
+things:
+i = ice
+
+rules:
+You slide on ice.
+
+hint: Start at the exit and work backwards: from which square could you slide into it?
+solution: DRDRDLDRRURURDLLD

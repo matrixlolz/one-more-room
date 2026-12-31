@@ -1,0 +1,24 @@
+name: An idea for a sentence
+description: Something the house should be able to say
+labels: [new sentence]
+body:
+  - type: input
+    id: sentence
+    attributes:
+      label: The sentence
+      placeholder: When you step on a rug, every chair moves up.
+    validations:
+      required: true
+  - type: textarea
+    id: puzzle
+    attributes:
+      label: Which puzzle would it make possible?
+      description: A small sketch of a map says more than a long description.
+    validations:
+      required: true
+  - type: checkboxes
+    id: self
+    attributes:
+      label: Would you like to build it?
+      options:
+        - label: Yes, please leave it for me.
