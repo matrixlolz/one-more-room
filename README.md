@@ -75,6 +75,6 @@ npm test
 
 ## Who made this
 
-The house belongs to everybody who has built a part of it. Their names are on their rooms and on the front page. It was started by [matrixlolz](https://github.com/matrixlolz) and built with [Claude Code](https://claude.com/claude-code).
+The house belongs to everybody who has built a part of it. Their names are on their rooms and on the front page. It was started by [matrixlolz](https://github.com/matrixlolz).
 
 [MIT licence](LICENSE).

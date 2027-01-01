@@ -101,6 +101,6 @@ Before you send code: `npm test` and `npm run check`.
 
 ## Help from AI
 
-Using an AI tool to help is fine. This project was built with one. But play the room yourself, make sure that the idea is good and say in the pull request what the tool did. Pull requests that nobody has played or read before sending are closed.
+Using an AI tool to help is fine. But play the room yourself, make sure that the idea is good and say in the pull request what the tool did. Pull requests that nobody has played or read before sending are closed.
 
 By sending something you agree that it is shared under the [MIT licence](LICENSE), and you confirm that you made it or are allowed to share it.
